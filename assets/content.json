@@ -1,5 +1,5 @@
 {
-  "version": "0.12.0",
+  "version": "0.13.0",
   "creator": {
     "name": "Mia Zhao",
     "website": "https://miazhao.com/"
@@ -545,6 +545,19 @@
       "video": "https://youtube.com/shorts/oCHR0h2zHhM",
       "description": "Words, speech, conversations, statements, and stories.",
       "videoNumber": 48
+    },
+    {
+      "char": "发",
+      "pinyin": "fā",
+      "meanings": [
+        "to send",
+        "to launch",
+        "to develop",
+        "to reveal"
+      ],
+      "video": "https://youtube.com/shorts/ATvUPzoFoHo",
+      "description": "Launching, departing, sending messages, losing one's temper, giving off light, generating electricity, having a fever, happening, discovering, and getting rich.",
+      "videoNumber": 49
     }
   ],
   "characterMeta": {
@@ -10724,14 +10737,124 @@
       "transparency": "extended",
       "priority": 220,
       "miaCharacters": ["话"]
+    },
+    {
+      "word": "发射",
+      "pinyin": "fāshè",
+      "meaning": "to launch; to fire",
+      "components": [{"char": "发", "gloss": "send out / launch"}, {"char": "射", "gloss": "shoot"}],
+      "explanation": "Send out + shoot → launch or fire.",
+      "category": "Action",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["发"]
+    },
+    {
+      "word": "出发",
+      "pinyin": "chūfā",
+      "meaning": "to set off; to depart",
+      "components": [{"char": "出", "gloss": "go out"}, {"char": "发", "gloss": "set off"}],
+      "explanation": "Go out + set off → depart or begin a journey.",
+      "category": "Travel",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["发"]
+    },
+    {
+      "word": "发消息",
+      "pinyin": "fā xiāoxi",
+      "meaning": "to send a message",
+      "components": [{"char": "发", "gloss": "send"}, {"char": "消息", "gloss": "message"}],
+      "explanation": "Send + message → send a message.",
+      "category": "Communication",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["发"]
+    },
+    {
+      "word": "发脾气",
+      "pinyin": "fā píqi",
+      "meaning": "to lose one's temper",
+      "components": [{"char": "发", "gloss": "release / express"}, {"char": "脾气", "gloss": "temper"}],
+      "explanation": "Express + temper → lose one's temper.",
+      "category": "Feelings",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["发"]
+    },
+    {
+      "word": "发光",
+      "pinyin": "fāguāng",
+      "meaning": "to give off light; to shine",
+      "components": [{"char": "发", "gloss": "emit / give off"}, {"char": "光", "gloss": "light"}],
+      "explanation": "Give off + light → shine or emit light.",
+      "category": "Nature",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["发"]
+    },
+    {
+      "word": "发电",
+      "pinyin": "fādiàn",
+      "meaning": "to generate electricity",
+      "components": [{"char": "发", "gloss": "generate"}, {"char": "电", "gloss": "electricity"}],
+      "explanation": "Generate + electricity → generate electricity.",
+      "category": "Technology",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["发"]
+    },
+    {
+      "word": "发烧",
+      "pinyin": "fāshāo",
+      "meaning": "to have a fever",
+      "components": [{"char": "发", "gloss": "develop"}, {"char": "烧", "gloss": "burn / fever"}],
+      "explanation": "Develop + fever → have a fever.",
+      "category": "Health",
+      "transparency": "extended",
+      "priority": 220,
+      "miaCharacters": ["发"]
+    },
+    {
+      "word": "发生",
+      "pinyin": "fāshēng",
+      "meaning": "to happen; to occur",
+      "components": [{"char": "发", "gloss": "come forth"}, {"char": "生", "gloss": "be born / arise"}],
+      "explanation": "Come forth + arise → happen or occur.",
+      "category": "Events",
+      "transparency": "lexicalized",
+      "priority": 220,
+      "miaCharacters": ["发"]
+    },
+    {
+      "word": "发现",
+      "pinyin": "fāxiàn",
+      "meaning": "to discover; to find out",
+      "components": [{"char": "发", "gloss": "reveal / bring forth"}, {"char": "现", "gloss": "appear / become visible"}],
+      "explanation": "Bring forth + become visible → discover or find out.",
+      "category": "Learning",
+      "transparency": "extended",
+      "priority": 220,
+      "miaCharacters": ["发"]
+    },
+    {
+      "word": "发财",
+      "pinyin": "fācái",
+      "meaning": "to get rich; to make a fortune",
+      "components": [{"char": "发", "gloss": "attain / bring forth"}, {"char": "财", "gloss": "wealth"}],
+      "explanation": "Attain + wealth → get rich or make a fortune.",
+      "category": "Fortune",
+      "transparency": "extended",
+      "priority": 220,
+      "miaCharacters": ["发"]
     }
   ],
   "miaPlaylist": {
     "url": "https://youtube.com/playlist?list=PLDTghNTlPMGg",
-    "capturedDate": "2026-10-19",
-    "videoCount": 48,
-    "listedWordCount": 402,
-    "uniqueWordCount": 370,
-    "note": "Canonical 48-video Mia Zhao lesson list. Extra app vocabulary may be added, but all source words from every listed video must remain present. The 手 lesson list was user-verified."
+    "capturedDate": "2026-10-26",
+    "videoCount": 49,
+    "listedWordCount": 412,
+    "uniqueWordCount": 380,
+    "note": "Canonical 49-video Mia Zhao lesson list. Extra app vocabulary may be added, but all source words from every listed video must remain present. The 手 lesson list was user-verified."
   }
 }
