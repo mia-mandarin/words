@@ -558,6 +558,18 @@
       "video": "https://youtube.com/shorts/ATvUPzoFoHo",
       "description": "Launching, departing, sending messages, losing one's temper, giving off light, generating electricity, having a fever, happening, discovering, and getting rich.",
       "videoNumber": 49
+    },
+    {
+      "char": "爱",
+      "pinyin": "ài",
+      "meanings": [
+        "love",
+        "to love",
+        "affection"
+      ],
+      "video": "https://youtube.com/shorts/OGmtHM1MEWQ",
+      "description": "Romantic love, dating, loved ones, cuteness, kindness, passion, favorites, hobbies, crying easily, and saving face.",
+      "videoNumber": 50
     }
   ],
   "characterMeta": {
@@ -5408,7 +5420,10 @@
       "explanation": "Love + feeling → romantic love.",
       "category": "Feelings",
       "transparency": "direct",
-      "priority": 95
+      "priority": 95,
+      "miaCharacters": [
+        "爱"
+      ]
     },
     {
       "word": "路口",
@@ -6747,7 +6762,8 @@
       "transparency": "direct",
       "priority": 220,
       "miaCharacters": [
-        "心"
+        "心",
+        "爱"
       ]
     },
     {
@@ -10847,14 +10863,102 @@
       "transparency": "extended",
       "priority": 220,
       "miaCharacters": ["发"]
+    },
+    {
+      "word": "恋爱",
+      "pinyin": "liàn'ài",
+      "meaning": "to date; to be in a relationship",
+      "components": [{"char": "恋", "gloss": "love / romance"}, {"char": "爱", "gloss": "love"}],
+      "explanation": "Romance + love → date or be in a romantic relationship.",
+      "category": "Relationships",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["爱"]
+    },
+    {
+      "word": "爱人",
+      "pinyin": "àiren",
+      "meaning": "spouse; loved one",
+      "components": [{"char": "爱", "gloss": "love"}, {"char": "人", "gloss": "person"}],
+      "explanation": "Love + person → one's spouse or loved one.",
+      "category": "Relationships",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["爱"]
+    },
+    {
+      "word": "可爱",
+      "pinyin": "kě'ài",
+      "meaning": "cute; adorable",
+      "components": [{"char": "可", "gloss": "can / able"}, {"char": "爱", "gloss": "love"}],
+      "explanation": "Able to be loved → cute or adorable.",
+      "category": "Personality",
+      "transparency": "extended",
+      "priority": 220,
+      "miaCharacters": ["爱"]
+    },
+    {
+      "word": "热爱",
+      "pinyin": "rè'ài",
+      "meaning": "to be passionate about; to love deeply",
+      "components": [{"char": "热", "gloss": "hot / passionate"}, {"char": "爱", "gloss": "love"}],
+      "explanation": "Passionate + love → love something deeply or be passionate about it.",
+      "category": "Feelings",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["爱"]
+    },
+    {
+      "word": "最爱",
+      "pinyin": "zuì'ài",
+      "meaning": "one's favorite; to love most",
+      "components": [{"char": "最", "gloss": "most"}, {"char": "爱", "gloss": "love"}],
+      "explanation": "Most + love → love most or one's favorite.",
+      "category": "Feelings",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["爱"]
+    },
+    {
+      "word": "爱好",
+      "pinyin": "àihào",
+      "meaning": "hobby; interest",
+      "components": [{"char": "爱", "gloss": "love / like"}, {"char": "好", "gloss": "good / like"}],
+      "explanation": "Like + what is good → a hobby or interest.",
+      "category": "Leisure",
+      "transparency": "lexicalized",
+      "priority": 220,
+      "miaCharacters": ["爱"]
+    },
+    {
+      "word": "爱哭",
+      "pinyin": "ài kū",
+      "meaning": "to cry easily",
+      "components": [{"char": "爱", "gloss": "tend to / love to"}, {"char": "哭", "gloss": "cry"}],
+      "explanation": "Tend to + cry → cry easily.",
+      "category": "Personality",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["爱"]
+    },
+    {
+      "word": "爱面子",
+      "pinyin": "ài miànzi",
+      "meaning": "to care about saving face",
+      "components": [{"char": "爱", "gloss": "care about"}, {"char": "面子", "gloss": "face / reputation"}],
+      "explanation": "Care about + face → care about one's reputation or saving face.",
+      "category": "Personality",
+      "transparency": "extended",
+      "priority": 220,
+      "miaCharacters": ["爱"]
     }
   ],
   "miaPlaylist": {
     "url": "https://youtube.com/playlist?list=PLDTghNTlPMGg",
-    "capturedDate": "2026-10-26",
-    "videoCount": 49,
-    "listedWordCount": 412,
-    "uniqueWordCount": 380,
-    "note": "Canonical 49-video Mia Zhao lesson list. Extra app vocabulary may be added, but all source words from every listed video must remain present. The 手 lesson list was user-verified."
+    "capturedDate": "2026-12-01",
+    "videoCount": 50,
+    "listedWordCount": 422,
+    "uniqueWordCount": 389,
+    "note": "Canonical 50-video Mia Zhao lesson list. Extra app vocabulary may be added, but all source words from every listed video must remain present. The 手 lesson list was user-verified."
   }
 }
