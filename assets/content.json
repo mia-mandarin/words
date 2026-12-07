@@ -1,5 +1,5 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "creator": {
     "name": "Mia Zhao",
     "website": "https://miazhao.com/"
@@ -570,6 +570,18 @@
       "video": "https://youtube.com/shorts/OGmtHM1MEWQ",
       "description": "Romantic love, dating, loved ones, cuteness, kindness, passion, favorites, hobbies, crying easily, and saving face.",
       "videoNumber": 50
+    },
+    {
+      "char": "白",
+      "pinyin": "bái",
+      "meanings": [
+        "white",
+        "clear",
+        "in vain"
+      ],
+      "video": "https://youtube.com/shorts/40nUQ3Nb2bY",
+      "description": "The color white, white clouds, Chinese cabbage, distilled liquor, daytime, understanding, confessing love, blank spaces, wasted effort, and daydreams.",
+      "videoNumber": 51
     }
   ],
   "characterMeta": {
@@ -4479,7 +4491,8 @@
       "transparency": "extended",
       "priority": 220,
       "miaCharacters": [
-        "天"
+        "天",
+        "白"
       ]
     },
     {
@@ -8470,7 +8483,8 @@
       "transparency": "direct",
       "priority": 220,
       "miaCharacters": [
-        "菜"
+        "菜",
+        "白"
       ]
     },
     {
@@ -10951,14 +10965,102 @@
       "transparency": "extended",
       "priority": 220,
       "miaCharacters": ["爱"]
+    },
+    {
+      "word": "白色",
+      "pinyin": "báisè",
+      "meaning": "the color white",
+      "components": [{"char": "白", "gloss": "white"}, {"char": "色", "gloss": "color"}],
+      "explanation": "White + color → the color white.",
+      "category": "Colors",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["白"]
+    },
+    {
+      "word": "白云",
+      "pinyin": "báiyún",
+      "meaning": "white clouds",
+      "components": [{"char": "白", "gloss": "white"}, {"char": "云", "gloss": "cloud"}],
+      "explanation": "White + cloud → white clouds.",
+      "category": "Nature",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["白"]
+    },
+    {
+      "word": "白酒",
+      "pinyin": "báijiǔ",
+      "meaning": "Chinese distilled liquor",
+      "components": [{"char": "白", "gloss": "clear / white"}, {"char": "酒", "gloss": "alcohol / liquor"}],
+      "explanation": "Clear + liquor → Chinese distilled liquor.",
+      "category": "Food & drink",
+      "transparency": "lexicalized",
+      "priority": 220,
+      "miaCharacters": ["白"]
+    },
+    {
+      "word": "明白",
+      "pinyin": "míngbai",
+      "meaning": "to understand; clear",
+      "components": [{"char": "明", "gloss": "bright / clear"}, {"char": "白", "gloss": "clear"}],
+      "explanation": "Bright + clear → understand or be clear.",
+      "category": "Understanding",
+      "transparency": "extended",
+      "priority": 220,
+      "miaCharacters": ["白"]
+    },
+    {
+      "word": "表白",
+      "pinyin": "biǎobái",
+      "meaning": "to confess one's love; to declare one's feelings",
+      "components": [{"char": "表", "gloss": "express / show"}, {"char": "白", "gloss": "clearly"}],
+      "explanation": "Express + clearly → confess one's love or declare one's feelings.",
+      "category": "Relationships",
+      "transparency": "extended",
+      "priority": 220,
+      "miaCharacters": ["白"]
+    },
+    {
+      "word": "空白",
+      "pinyin": "kòngbái",
+      "meaning": "blank space; blank",
+      "components": [{"char": "空", "gloss": "empty"}, {"char": "白", "gloss": "blank"}],
+      "explanation": "Empty + blank → a blank space or blank area.",
+      "category": "Descriptions",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["白"]
+    },
+    {
+      "word": "白费",
+      "pinyin": "báifèi",
+      "meaning": "to waste time or effort",
+      "components": [{"char": "白", "gloss": "in vain"}, {"char": "费", "gloss": "spend / use up"}],
+      "explanation": "In vain + spend → waste time or effort.",
+      "category": "Actions",
+      "transparency": "extended",
+      "priority": 220,
+      "miaCharacters": ["白"]
+    },
+    {
+      "word": "白日梦",
+      "pinyin": "báirìmèng",
+      "meaning": "a daydream; an unrealistic fantasy",
+      "components": [{"char": "白日", "gloss": "daytime"}, {"char": "梦", "gloss": "dream"}],
+      "explanation": "Daytime + dream → a daydream or unrealistic fantasy.",
+      "category": "Thoughts",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["白"]
     }
   ],
   "miaPlaylist": {
     "url": "https://youtube.com/playlist?list=PLDTghNTlPMGg",
-    "capturedDate": "2026-12-01",
-    "videoCount": 50,
-    "listedWordCount": 422,
-    "uniqueWordCount": 389,
-    "note": "Canonical 50-video Mia Zhao lesson list. Extra app vocabulary may be added, but all source words from every listed video must remain present. The 手 lesson list was user-verified."
+    "capturedDate": "2026-12-07",
+    "videoCount": 51,
+    "listedWordCount": 432,
+    "uniqueWordCount": 397,
+    "note": "Canonical 51-video Mia Zhao lesson list. Extra app vocabulary may be added, but all source words from every listed video must remain present. The 手 lesson list was user-verified."
   }
 }
