@@ -1,5 +1,5 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "creator": {
     "name": "Mia Zhao",
     "website": "https://miazhao.com/"
@@ -582,6 +582,18 @@
       "video": "https://youtube.com/shorts/40nUQ3Nb2bY",
       "description": "The color white, white clouds, Chinese cabbage, distilled liquor, daytime, understanding, confessing love, blank spaces, wasted effort, and daydreams.",
       "videoNumber": 51
+    },
+    {
+      "char": "包",
+      "pinyin": "bāo",
+      "meanings": [
+        "bag",
+        "to wrap",
+        "to include"
+      ],
+      "video": "https://youtube.com/shorts/WJeTXaj4r4M",
+      "description": "Backpacks, schoolbags, wallets, red envelopes, filled buns, bread, packaging, takeout, free shipping, and reaction stickers.",
+      "videoNumber": 52
     }
   ],
   "characterMeta": {
@@ -4787,7 +4799,8 @@
       "transparency": "direct",
       "priority": 220,
       "miaCharacters": [
-        "钱"
+        "钱",
+        "包"
       ]
     },
     {
@@ -5147,7 +5160,8 @@
       "transparency": "direct",
       "priority": 220,
       "miaCharacters": [
-        "书"
+        "书",
+        "包"
       ]
     },
     {
@@ -11053,14 +11067,102 @@
       "transparency": "direct",
       "priority": 220,
       "miaCharacters": ["白"]
+    },
+    {
+      "word": "背包",
+      "pinyin": "bèibāo",
+      "meaning": "backpack",
+      "components": [{"char": "背", "gloss": "back"}, {"char": "包", "gloss": "bag"}],
+      "explanation": "Back + bag → backpack.",
+      "category": "Objects",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["包"]
+    },
+    {
+      "word": "红包",
+      "pinyin": "hóngbāo",
+      "meaning": "red envelope containing money",
+      "components": [{"char": "红", "gloss": "red"}, {"char": "包", "gloss": "envelope / package"}],
+      "explanation": "Red + envelope → a red envelope containing money.",
+      "category": "Money",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["包"]
+    },
+    {
+      "word": "包子",
+      "pinyin": "bāozi",
+      "meaning": "steamed bun with filling",
+      "components": [{"char": "包", "gloss": "wrap"}, {"char": "子", "gloss": "noun suffix"}],
+      "explanation": "Wrapped + noun suffix → a filled steamed bun.",
+      "category": "Food & drink",
+      "transparency": "extended",
+      "priority": 220,
+      "miaCharacters": ["包"]
+    },
+    {
+      "word": "面包",
+      "pinyin": "miànbāo",
+      "meaning": "bread",
+      "components": [{"char": "面", "gloss": "flour"}, {"char": "包", "gloss": "bun / package"}],
+      "explanation": "Flour + bun → bread.",
+      "category": "Food & drink",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["包"]
+    },
+    {
+      "word": "包装",
+      "pinyin": "bāozhuāng",
+      "meaning": "to package; packaging",
+      "components": [{"char": "包", "gloss": "wrap / package"}, {"char": "装", "gloss": "load / put on"}],
+      "explanation": "Package + put in place → package or packaging.",
+      "category": "Commerce",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["包"]
+    },
+    {
+      "word": "打包",
+      "pinyin": "dǎbāo",
+      "meaning": "to pack up; to get food to go",
+      "components": [{"char": "打", "gloss": "do / pack"}, {"char": "包", "gloss": "pack / wrap"}],
+      "explanation": "Do + pack → pack up or get food to go.",
+      "category": "Actions",
+      "transparency": "lexicalized",
+      "priority": 220,
+      "miaCharacters": ["包"]
+    },
+    {
+      "word": "包邮",
+      "pinyin": "bāoyóu",
+      "meaning": "free shipping",
+      "components": [{"char": "包", "gloss": "include / cover"}, {"char": "邮", "gloss": "mail / postage"}],
+      "explanation": "Cover + postage → shipping included or free shipping.",
+      "category": "Shopping",
+      "transparency": "direct",
+      "priority": 220,
+      "miaCharacters": ["包"]
+    },
+    {
+      "word": "表情包",
+      "pinyin": "biǎoqíngbāo",
+      "meaning": "meme; reaction sticker",
+      "components": [{"char": "表情", "gloss": "expression"}, {"char": "包", "gloss": "package / collection"}],
+      "explanation": "Expression + collection → a meme or reaction sticker.",
+      "category": "Internet",
+      "transparency": "extended",
+      "priority": 220,
+      "miaCharacters": ["包"]
     }
   ],
   "miaPlaylist": {
     "url": "https://youtube.com/playlist?list=PLDTghNTlPMGg",
-    "capturedDate": "2026-12-07",
-    "videoCount": 51,
-    "listedWordCount": 432,
-    "uniqueWordCount": 397,
-    "note": "Canonical 51-video Mia Zhao lesson list. Extra app vocabulary may be added, but all source words from every listed video must remain present. The 手 lesson list was user-verified."
+    "capturedDate": "2026-12-21",
+    "videoCount": 52,
+    "listedWordCount": 442,
+    "uniqueWordCount": 405,
+    "note": "Canonical 52-video Mia Zhao lesson list. Extra app vocabulary may be added, but all source words from every listed video must remain present. The 手 lesson list was user-verified."
   }
 }
